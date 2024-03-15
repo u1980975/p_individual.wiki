@@ -1,0 +1,1 @@
+Bueno la practica ha tenido una dificultad normal, lo que mas ha costado es mostrar las cartas durante 1 segundos, pero lo demás viendo un poco los PowerPoints se ha hecho fácil.
