@@ -8,4 +8,4 @@ iii. Descripció de les parts més rellevants de la implementació
 Se ha usado mucho el sessionStorage, para guardar las variables necesarias para el nivel.
 
 iv. Conclusions i problemes trobats 
-Los problemas mas grandes que he encontrado es en la parte de guardar partida del modo 1 y 2, en el modo 1 no se carga bien las cartas y se esconden. En el modo dos no esta implementado.
+Los problemas mas grandes que he encontrado es en la parte de guardar partida del modo 1 y 2, en el modo 2 no se carga bien las cartas y se esconden. Ha sido una buena practica
